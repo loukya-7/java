@@ -1,0 +1,13 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "runTests",
+            "type": "shell",
+            "command": "javac -cp lib/junit-platform-console-standalone-1.8.1.jar -d bin src/Player.java src/Dice.java src/Arena.java test/PlayerTest.java && java -jar lib/junit-platform-console-standalone-1.8.1.jar --class-path bin --scan-classpath",
+            "group": "build",
+            "problemMatcher": ["$javac"],
+            "detail": "Generated task for running JUnit tests."
+        }
+    ]
+}
